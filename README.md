@@ -5,7 +5,7 @@
 - 主题总数：**73**（成功取到截图 **69**）
 - 图片来源：各主题仓库的 `.meta/screenshots/`、`README.md` 引用图或常见预览图（**外链直引，本仓库不存图片**）
 - 在线画廊：[wmhx.github.io/pegasus-theme-gallery/](https://wmhx.github.io/pegasus-theme-gallery/)（可搜索、可放大，比 README 好翻）
-- 最近更新：2026-11-23 12:58 UTC
+- 最近更新：2026-11-30 13:52 UTC
 
 > 截图版权归各主题作者所有，这里仅作预览展示。点击图片可跳转到原仓库。
 > 网格里是 400px 缩略图（约 4 MB 全量），原图链接见每个主题的仓库。
@@ -582,12 +582,11 @@
 
 </details>
 
-<details><summary><b>Retro Mega Neo</b> (@hazem-abdelghani) — 3 张</summary>
+<details><summary><b>Retro Mega Neo</b> (@hazem-abdelghani) — 2 张</summary>
 
 <p>
   <img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fhazem-abdelghani%2Fretromega-neo%2FHEAD%2F.meta%2Fscreenshots%2Fcollections.png&w=400&output=jpg&q=80" width="420" alt="Retro Mega Neo">
   <img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fhazem-abdelghani%2Fretromega-neo%2FHEAD%2F.meta%2Fscreenshots%2Fsidebar.png&w=400&output=jpg&q=80" width="420" alt="Retro Mega Neo">
-  <img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fhazem-abdelghani%2Fretromega-neo%2FHEAD%2F.meta%2Fscreenshots%2Fgrid.png&w=400&output=jpg&q=80" width="420" alt="Retro Mega Neo">
 </p>
 
 </details>
