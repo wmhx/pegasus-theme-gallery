@@ -5,7 +5,7 @@
 - 主题总数：**73**（成功取到截图 **69**）
 - 图片来源：各主题仓库的 `.meta/screenshots/`、`README.md` 引用图或常见预览图（**外链直引，本仓库不存图片**）
 - 在线画廊：[wmhx.github.io/pegasus-theme-gallery/](https://wmhx.github.io/pegasus-theme-gallery/)（可搜索、可放大，比 README 好翻）
-- 最近更新：2026-11-30 13:52 UTC
+- 最近更新：2026-12-21 10:44 UTC
 
 > 截图版权归各主题作者所有，这里仅作预览展示。点击图片可跳转到原仓库。
 > 网格里是 400px 缩略图（约 4 MB 全量），原图链接见每个主题的仓库。
@@ -467,7 +467,7 @@
       <sub>@ZagonAb</sub>
     </td>
     <td align="center" valign="top" width="33%">
-      <a href="https://github.com/ZagonAb/Vapour-Pegasus"><img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2FZagonAb%2FVapour-Pegasus%2F6ca16d65f4aecfe878e5a1c2715e21fe9a6cb500%2F.meta%2Fscreenshots%2Fscreen0.png&w=400&output=jpg&q=80" alt="Vapour Pegasus" width="300"></a>
+      <a href="https://github.com/ZagonAb/Vapour-Pegasus"><img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2FZagonAb%2FVapour-Pegasus%2F064d125c5a023702ae61d320a3b391d6fc55bcf5%2F.meta%2Fscreenshots%2Fscreen0.png&w=400&output=jpg&q=80" alt="Vapour Pegasus" width="300"></a>
       <br><br>
       <b><a href="https://github.com/ZagonAb/Vapour-Pegasus">Vapour Pegasus</a></b><br>
       <sub>@ZagonAb</sub>
@@ -936,8 +936,8 @@
 <details><summary><b>Vapour Pegasus</b> (@ZagonAb) — 2 张</summary>
 
 <p>
-  <img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2FZagonAb%2FVapour-Pegasus%2F6ca16d65f4aecfe878e5a1c2715e21fe9a6cb500%2F.meta%2Fscreenshots%2Fscreen0.png&w=400&output=jpg&q=80" width="420" alt="Vapour Pegasus">
-  <img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2FZagonAb%2FVapour-Pegasus%2F6ca16d65f4aecfe878e5a1c2715e21fe9a6cb500%2F.meta%2Fscreenshots%2Fscreen1.png&w=400&output=jpg&q=80" width="420" alt="Vapour Pegasus">
+  <img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2FZagonAb%2FVapour-Pegasus%2F064d125c5a023702ae61d320a3b391d6fc55bcf5%2F.meta%2Fscreenshots%2Fscreen0.png&w=400&output=jpg&q=80" width="420" alt="Vapour Pegasus">
+  <img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2FZagonAb%2FVapour-Pegasus%2F064d125c5a023702ae61d320a3b391d6fc55bcf5%2F.meta%2Fscreenshots%2Fscreen1.png&w=400&output=jpg&q=80" width="420" alt="Vapour Pegasus">
 </p>
 
 </details>
