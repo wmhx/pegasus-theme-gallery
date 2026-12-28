@@ -1,11 +1,11 @@
 # Pegasus Frontend 主题截图画廊
 
-把 [pegasus-theme-gallery-db](https://github.com/mmatyas/pegasus-theme-gallery-db) 里 **全部 73 个 Pegasus 前端主题**的截图直接铺在 README 里，打开即可预览，不用一个个点进仓库。
+把 [pegasus-theme-gallery-db](https://github.com/mmatyas/pegasus-theme-gallery-db) 里 **全部 75 个 Pegasus 前端主题**的截图直接铺在 README 里，打开即可预览，不用一个个点进仓库。
 
-- 主题总数：**73**（成功取到截图 **69**）
+- 主题总数：**75**（成功取到截图 **71**）
 - 图片来源：各主题仓库的 `.meta/screenshots/`、`README.md` 引用图或常见预览图（**外链直引，本仓库不存图片**）
 - 在线画廊：[wmhx.github.io/pegasus-theme-gallery/](https://wmhx.github.io/pegasus-theme-gallery/)（可搜索、可放大，比 README 好翻）
-- 最近更新：2026-12-21 10:44 UTC
+- 最近更新：2026-12-28 11:42 UTC
 
 > 截图版权归各主题作者所有，这里仅作预览展示。点击图片可跳转到原仓库。
 > 网格里是 400px 缩略图（约 4 MB 全量），原图链接见每个主题的仓库。
@@ -13,7 +13,7 @@
 ## 目录
 
 <p>
-[Amberline](https://github.com/ZagonAb/Amberline) · @ZagonAb · [amiga workbench](https://github.com/LeeBigelow/pegasus-theme-amiga-workbench) · @LeeBigelow · [bartopOS v1.0](https://github.com/r3tro80/bartopOS) · @r3tro80 · [BigScreenFE](https://github.com/ZagonAb/BigScreenFE) · @ZagonAb · [Clean Covers](https://github.com/mlumeau/pegasus-theme-clean-covers) · @mlumeau · [Clean Covers Desktop](https://github.com/mlumeau/pegasus-theme-clean-covers-desktop) · @mlumeau · [clearOS v1.1](https://github.com/PlayingKarrde/clearOS) · @PlayingKarrde · [Collection Hub](https://github.com/ZagonAb/Collection-Hub) · @ZagonAb · [COLORFUL](https://github.com/RobZombie9043/COLORFUL) · @RobZombie9043 · [ColorShader](https://github.com/ZagonAb/ColorShader) · @ZagonAb · [EasyLaunch](https://github.com/VGmove/EasyLaunch) · @VGmove · [Epic Memories](https://github.com/FrenchGithubUser/epic-memories-theme) · @FrenchGithubUser · [ES-DE Slate theme for Pegasus](https://github.com/nicjansma/pegasus-theme-slate-es-de) · @nicjansma · [ES2 Simple theme for Pegasus](https://github.com/mmatyas/pegasus-theme-es2-simple) · @mmatyas · [Famicom Beach theme for Pegasus](https://github.com/mmatyas/pegasus-theme-9999999-in-1) · @mmatyas · [Flat Ozone theme for Pegasus](https://github.com/ZagonAb/Flat-Ozone) · @ZagonAb · [FlatFlix](https://github.com/ZagonAb/FlatFlix) · @ZagonAb · [Flixnet theme for Pegasus](https://github.com/basvroegop/RetroidFlix) · @basvroegop · [Flixnet theme for Pegasus](https://github.com/mmatyas/pegasus-theme-flixnet) · @mmatyas · [gameOS - Fire v1.0](https://github.com/jimbob4000/gameOS) · @jimbob4000 · [gameOS fire sKye](https://github.com/HomeStarRunnerTron/gameOS-fire-sKye) · @HomeStarRunnerTron · [gameOS v1.10](https://github.com/PlayingKarrde/gameOS) · @PlayingKarrde · [Grid Micro theme for Pegasus](https://github.com/mmatyas/pegasus-theme-grid-micro) · @mmatyas · [Grid theme for Pegasus](https://github.com/mmatyas/pegasus-theme-grid) · @mmatyas · [library](https://github.com/Fr75s/library) · @Fr75s · [Ludens](https://github.com/ZagonAb/Ludens-Pegasus) · @ZagonAb · [Minimis](https://github.com/waldnercharles/Minimis) · @waldnercharles · [neoretrō v0.131](https://github.com/valsou/neoretro) · @valsou · [New Pegasus Experience Theme](https://github.com/riquenunes/pegasus-theme-npe) · @riquenunes · [Nostalgia-Grid theme for Pegasus](https://github.com/ZagonAb/Nostalgia-Grid) · @ZagonAb · [Nyxel](https://github.com/aj5649169-svg/Nyxel) · @aj5649169-svg · [PEGASUS BEACON LITE](https://github.com/ZagonAb/pegasus-beacon-lite) · @ZagonAb · [pegasus box](https://github.com/ZagonAb/pegasus-box) · @ZagonAb · [Pegasus Boy Lite](https://github.com/thomas0465/PegasusBoyLite) · @thomas0465 · [Pegasus Grid theme for Retroid Pocket 2](https://github.com/DFOXpro/rp2-pegasus-theme-grid) · @DFOXpro · [pegasus-theme-genre-filter](https://github.com/flagrant99/pegasus-theme-genre-filter) · @flagrant99 · [pegasus-theme-gpiOS](https://github.com/SinisterSpatula/pegasus-theme-gpiOS) · @SinisterSpatula · [Pegasus-theme-XrossMediaBar](https://github.com/Lx-Dm/Pegasus-theme-XrossMediaBar) · @Lx-Dm · [PlayHub](https://github.com/ZagonAb/PlayHub) · @ZagonAb · [Polystation theme for Pegasus](https://github.com/carloslmar/pegasus-theme-9999999-in-1-poly) · @carloslmar · [prosperoOS v0.1](https://github.com/PlayingKarrde/prosperoOS) · @PlayingKarrde · [RefiOS (a fork of Flixnet)](https://github.com/eleo95/pegasus-theme-refiOS) · @eleo95 · [Relay by Operator](https://github.com/BergGameDev/pegasus-theme-relay) · @BergGameDev · [Reprise](https://github.com/ilyasturki/pegasus-theme-reprise) · @ilyasturki · [Retro Mega Neo](https://github.com/hazem-abdelghani/retromega-neo) · @hazem-abdelghani · [Retro Mega Next](https://github.com/plaidman/retromega-next) · @plaidman · [Retro Mega v0.4](https://github.com/djfumberger/retromega) · @djfumberger · [Retroid Pocket RG351 Theme](https://github.com/dragoonDorise/RP-RG351) · @dragoonDorise · [Retroid Pocket Switch Theme](https://github.com/dragoonDorise/RP-Switch) · @dragoonDorise · [RetroidStation](https://github.com/basvroegop/RetroidStation) · @basvroegop · [Revolution Menu](https://github.com/travrei/revolutionmenu) · @travrei · [RGLegacy](https://github.com/ZagonAb/RGLegacy) · @ZagonAb · [Run&Game](https://github.com/ZagonAb/Run-Game) · @ZagonAb · [Secretary theme for Pegasus](https://github.com/mmatyas/pegasus-theme-secretary) · @mmatyas · [shinretro](https://github.com/TigraTT-Driver/shinretro) · @TigraTT-Driver · [Skyline OS 2](https://github.com/Gheovgos/skylineOS2) · @Gheovgos · [skylineOS](https://github.com/RBertoCases/skylineOS) · @RBertoCases · [skylineOS++](https://github.com/ismaelestalayo/skylineOSP) · @ismaelestalayo · [slatest](https://github.com/LeeBigelow/pegasus-theme-slatest) · @LeeBigelow · [Sleipnir](https://github.com/y-muller/retromega-sleipnir) · @y-muller · [Slick theme for Pegasus](https://github.com/buzz/pegasus-theme-slick) · @buzz · [struceOS-Pegasus-Theme](https://github.com/my-name-is-p/struceOS-Pegasus-Theme) · @my-name-is-p · [switchOS v0.3](https://github.com/PlayingKarrde/switchOS) · @PlayingKarrde · [The Homage v0.5.0](https://github.com/asdfgasfhsn/pegasus-theme-homage) · @asdfgasfhsn · [Vapour Pegasus](https://github.com/ZagonAb/Vapour-Pegasus) · @ZagonAb · [VideoGame](https://github.com/ZagonAb/VideoGame) · @ZagonAb · [XboxOS (a fork of gameOS)](https://github.com/alfredolvera/XboxOS) · @alfredolvera · [XboxOSv2](https://github.com/luxureousproductions-bit/XboxOSv2) · @luxureousproductions-bit · [ZEPHYR v1.1](https://github.com/rutantan/zephyr) · @rutantan
+[AETHON](https://github.com/ZagonAb/Aethon) · @ZagonAb · [Amberline](https://github.com/ZagonAb/Amberline) · @ZagonAb · [amiga workbench](https://github.com/LeeBigelow/pegasus-theme-amiga-workbench) · @LeeBigelow · [bartopOS 2.1](https://github.com/r3tro80/bartopOS) · @r3tro80 · [BigScreenFE](https://github.com/ZagonAb/BigScreenFE) · @ZagonAb · [Clean Covers](https://github.com/mlumeau/pegasus-theme-clean-covers) · @mlumeau · [Clean Covers Desktop](https://github.com/mlumeau/pegasus-theme-clean-covers-desktop) · @mlumeau · [clearOS v1.1](https://github.com/PlayingKarrde/clearOS) · @PlayingKarrde · [Collection Hub](https://github.com/ZagonAb/Collection-Hub) · @ZagonAb · [COLORFUL](https://github.com/RobZombie9043/COLORFUL) · @RobZombie9043 · [ColorShader](https://github.com/ZagonAb/ColorShader) · @ZagonAb · [EasyLaunch](https://github.com/VGmove/EasyLaunch) · @VGmove · [Epic Memories](https://github.com/FrenchGithubUser/epic-memories-theme) · @FrenchGithubUser · [ES-DE Slate theme for Pegasus](https://github.com/nicjansma/pegasus-theme-slate-es-de) · @nicjansma · [ES2 Simple theme for Pegasus](https://github.com/mmatyas/pegasus-theme-es2-simple) · @mmatyas · [Famicom Beach theme for Pegasus](https://github.com/mmatyas/pegasus-theme-9999999-in-1) · @mmatyas · [Flat Ozone theme for Pegasus](https://github.com/ZagonAb/Flat-Ozone) · @ZagonAb · [FlatFlix](https://github.com/ZagonAb/FlatFlix) · @ZagonAb · [Flixnet theme for Pegasus](https://github.com/basvroegop/RetroidFlix) · @basvroegop · [Flixnet theme for Pegasus](https://github.com/mmatyas/pegasus-theme-flixnet) · @mmatyas · [gameOS - Fire v1.0](https://github.com/jimbob4000/gameOS) · @jimbob4000 · [gameOS fire sKye](https://github.com/HomeStarRunnerTron/gameOS-fire-sKye) · @HomeStarRunnerTron · [gameOS v1.10](https://github.com/PlayingKarrde/gameOS) · @PlayingKarrde · [Grid Micro theme for Pegasus](https://github.com/mmatyas/pegasus-theme-grid-micro) · @mmatyas · [Grid theme for Pegasus](https://github.com/mmatyas/pegasus-theme-grid) · @mmatyas · [library](https://github.com/Fr75s/library) · @Fr75s · [Ludens](https://github.com/ZagonAb/Ludens-Pegasus) · @ZagonAb · [Minimis](https://github.com/waldnercharles/Minimis) · @waldnercharles · [neoretrō v0.131](https://github.com/valsou/neoretro) · @valsou · [New Pegasus Experience Theme](https://github.com/riquenunes/pegasus-theme-npe) · @riquenunes · [Nostalgia-Grid theme for Pegasus](https://github.com/ZagonAb/Nostalgia-Grid) · @ZagonAb · [Nyxel](https://github.com/aj5649169-svg/Nyxel) · @aj5649169-svg · [PEGASUS BEACON LITE](https://github.com/ZagonAb/pegasus-beacon-lite) · @ZagonAb · [pegasus box](https://github.com/ZagonAb/pegasus-box) · @ZagonAb · [Pegasus Boy Lite](https://github.com/thomas0465/PegasusBoyLite) · @thomas0465 · [Pegasus Grid theme for Retroid Pocket 2](https://github.com/DFOXpro/rp2-pegasus-theme-grid) · @DFOXpro · [pegasus-theme-genre-filter](https://github.com/flagrant99/pegasus-theme-genre-filter) · @flagrant99 · [pegasus-theme-gpiOS](https://github.com/SinisterSpatula/pegasus-theme-gpiOS) · @SinisterSpatula · [Pegasus-theme-XrossMediaBar](https://github.com/Lx-Dm/Pegasus-theme-XrossMediaBar) · @Lx-Dm · [PlayHub](https://github.com/ZagonAb/PlayHub) · @ZagonAb · [Polystation theme for Pegasus](https://github.com/carloslmar/pegasus-theme-9999999-in-1-poly) · @carloslmar · [prosperoOS v0.1](https://github.com/PlayingKarrde/prosperoOS) · @PlayingKarrde · [RefiOS (a fork of Flixnet)](https://github.com/eleo95/pegasus-theme-refiOS) · @eleo95 · [Relay by Operator](https://github.com/BergGameDev/pegasus-theme-relay) · @BergGameDev · [Reprise](https://github.com/ilyasturki/pegasus-theme-reprise) · @ilyasturki · [Retro Mega Neo](https://github.com/hazem-abdelghani/retromega-neo) · @hazem-abdelghani · [Retro Mega Next](https://github.com/plaidman/retromega-next) · @plaidman · [Retro Mega v0.4](https://github.com/djfumberger/retromega) · @djfumberger · [Retroid Pocket RG351 Theme](https://github.com/dragoonDorise/RP-RG351) · @dragoonDorise · [Retroid Pocket Switch Theme](https://github.com/dragoonDorise/RP-Switch) · @dragoonDorise · [RetroidStation](https://github.com/basvroegop/RetroidStation) · @basvroegop · [Revolution Menu](https://github.com/travrei/revolutionmenu) · @travrei · [RGLegacy](https://github.com/ZagonAb/RGLegacy) · @ZagonAb · [Run&Game](https://github.com/ZagonAb/Run-Game) · @ZagonAb · [Secretary theme for Pegasus](https://github.com/mmatyas/pegasus-theme-secretary) · @mmatyas · [shinretro](https://github.com/TigraTT-Driver/shinretro) · @TigraTT-Driver · [Skyline OS 2](https://github.com/Gheovgos/skylineOS2) · @Gheovgos · [skylineOS](https://github.com/RBertoCases/skylineOS) · @RBertoCases · [skylineOS++](https://github.com/ismaelestalayo/skylineOSP) · @ismaelestalayo · [slatest](https://github.com/LeeBigelow/pegasus-theme-slatest) · @LeeBigelow · [Sleipnir](https://github.com/y-muller/retromega-sleipnir) · @y-muller · [Slick theme for Pegasus](https://github.com/buzz/pegasus-theme-slick) · @buzz · [struceOS-Pegasus-Theme](https://github.com/my-name-is-p/struceOS-Pegasus-Theme) · @my-name-is-p · [switchOS v0.3](https://github.com/PlayingKarrde/switchOS) · @PlayingKarrde · [The Homage v0.5.0](https://github.com/asdfgasfhsn/pegasus-theme-homage) · @asdfgasfhsn · [Vapour Pegasus](https://github.com/ZagonAb/Vapour-Pegasus) · @ZagonAb · [VideoGame](https://github.com/ZagonAb/VideoGame) · @ZagonAb · [XboxOS (a fork of gameOS)](https://github.com/alfredolvera/XboxOS) · @alfredolvera · [XboxOSv2](https://github.com/luxureousproductions-bit/XboxOSv2) · @luxureousproductions-bit · [XBSX|Experience](https://github.com/luxureousproductions-bit/XBSX-Experience) · @luxureousproductions-bit · [ZEPHYR v1.1](https://github.com/rutantan/zephyr) · @rutantan
 </p>
 
 ## 截图预览
@@ -133,7 +133,7 @@
       <sub>@Gheovgos</sub>
     </td>
     <td align="center" valign="top" width="33%">
-      <a href="https://github.com/hazem-abdelghani/retromega-neo"><img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fhazem-abdelghani%2Fretromega-neo%2FHEAD%2F.meta%2Fscreenshots%2Fcollections.png&w=400&output=jpg&q=80" alt="Retro Mega Neo" width="300"></a>
+      <a href="https://github.com/hazem-abdelghani/retromega-neo"><img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fhazem-abdelghani%2Fretromega-neo%2FHEAD%2F.meta%2Flogo%2FRetro-Mega-Neo-Logo.png&w=400&output=jpg&q=80" alt="Retro Mega Neo" width="300"></a>
       <br><br>
       <b><a href="https://github.com/hazem-abdelghani/retromega-neo">Retro Mega Neo</a></b><br>
       <sub>@hazem-abdelghani</sub>
@@ -187,19 +187,25 @@
       <sub>@luxureousproductions-bit</sub>
     </td>
     <td align="center" valign="top" width="33%">
+      <a href="https://github.com/luxureousproductions-bit/XBSX-Experience"><img src="https://images.weserv.nl/?url=https%3A%2F%2Fgithub.com%2Fuser-attachments%2Fassets%2Fd3533a0f-cc5c-4db8-9817-d55f2e144134&w=400&output=jpg&q=80" alt="XBSX|Experience" width="300"></a>
+      <br><br>
+      <b><a href="https://github.com/luxureousproductions-bit/XBSX-Experience">XBSX|Experience</a></b><br>
+      <sub>@luxureousproductions-bit</sub>
+    </td>
+    <td align="center" valign="top" width="33%">
       <a href="https://github.com/Lx-Dm/Pegasus-theme-XrossMediaBar"><img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2FLx-Dm%2FPegasus-theme-XrossMediaBar%2Fmain%2F.meta%2Fscreenshot.jpg&w=400&output=jpg&q=80" alt="Pegasus-theme-XrossMediaBar" width="300"></a>
       <br><br>
       <b><a href="https://github.com/Lx-Dm/Pegasus-theme-XrossMediaBar">Pegasus-theme-XrossMediaBar</a></b><br>
       <sub>@Lx-Dm</sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/mlumeau/pegasus-theme-clean-covers"><img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmlumeau%2Fpegasus-theme-clean-covers%2FHEAD%2Fscreenshots%2Fscreenshot1.webp&w=400&output=jpg&q=80" alt="Clean Covers" width="300"></a>
       <br><br>
       <b><a href="https://github.com/mlumeau/pegasus-theme-clean-covers">Clean Covers</a></b><br>
       <sub>@mlumeau</sub>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/mlumeau/pegasus-theme-clean-covers-desktop"><img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmlumeau%2Fpegasus-theme-clean-covers-desktop%2FHEAD%2Fscreenshots%2Fscreenshot1.webp&w=400&output=jpg&q=80" alt="Clean Covers Desktop" width="300"></a>
       <br><br>
@@ -212,14 +218,14 @@
       <b><a href="https://github.com/mmatyas/pegasus-theme-9999999-in-1">Famicom Beach theme for Pegasus</a></b><br>
       <sub>@mmatyas</sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/mmatyas/pegasus-theme-es2-simple"><img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmmatyas%2Fpegasus-theme-es2-simple%2FHEAD%2F.meta%2Fscreenshot.png&w=400&output=jpg&q=80" alt="ES2 Simple theme for Pegasus" width="300"></a>
       <br><br>
       <b><a href="https://github.com/mmatyas/pegasus-theme-es2-simple">ES2 Simple theme for Pegasus</a></b><br>
       <sub>@mmatyas</sub>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/mmatyas/pegasus-theme-flixnet"><img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmmatyas%2Fpegasus-theme-flixnet%2FHEAD%2F.meta%2Fscreenshot.jpg&w=400&output=jpg&q=80" alt="Flixnet theme for Pegasus" width="300"></a>
       <br><br>
@@ -232,14 +238,14 @@
       <b><a href="https://github.com/mmatyas/pegasus-theme-grid">Grid theme for Pegasus</a></b><br>
       <sub>@mmatyas</sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/mmatyas/pegasus-theme-grid-micro"><img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmmatyas%2Fpegasus-theme-grid-micro%2FHEAD%2F.meta%2Fscreenshot_a.png&w=400&output=jpg&q=80" alt="Grid Micro theme for Pegasus" width="300"></a>
       <br><br>
       <b><a href="https://github.com/mmatyas/pegasus-theme-grid-micro">Grid Micro theme for Pegasus</a></b><br>
       <sub>@mmatyas</sub>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/mmatyas/pegasus-theme-secretary"><img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmmatyas%2Fpegasus-theme-secretary%2FHEAD%2F.meta%2Fscreenshot.png&w=400&output=jpg&q=80" alt="Secretary theme for Pegasus" width="300"></a>
       <br><br>
@@ -252,14 +258,14 @@
       <b><a href="https://github.com/my-name-is-p/struceOS-Pegasus-Theme">struceOS-Pegasus-Theme</a></b><br>
       <sub>@my-name-is-p</sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/nicjansma/pegasus-theme-slate-es-de"><img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnicjansma%2Fpegasus-theme-slate-es-de%2FHEAD%2F.meta%2Fscreenshot.png&w=400&output=jpg&q=80" alt="ES-DE Slate theme for Pegasus" width="300"></a>
       <br><br>
       <b><a href="https://github.com/nicjansma/pegasus-theme-slate-es-de">ES-DE Slate theme for Pegasus</a></b><br>
       <sub>@nicjansma</sub>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/plaidman/retromega-next"><img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fplaidman%2Fretromega-next%2FHEAD%2F.meta%2Fscreenshots%2Freadme%2Fcollections.png&w=400&output=jpg&q=80" alt="Retro Mega Next" width="300"></a>
       <br><br>
@@ -272,14 +278,14 @@
       <b><a href="https://github.com/PlayingKarrde/clearOS">clearOS v1.1</a></b><br>
       <sub>@PlayingKarrde</sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/PlayingKarrde/gameOS"><img src="https://images.weserv.nl/?url=https%3A%2F%2Fi.imgur.com%2FJ4Jh4rq.jpg&w=400&output=jpg&q=80" alt="gameOS v1.10" width="300"></a>
       <br><br>
       <b><a href="https://github.com/PlayingKarrde/gameOS">gameOS v1.10</a></b><br>
       <sub>@PlayingKarrde</sub>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/PlayingKarrde/prosperoOS"><img src="https://images.weserv.nl/?url=https%3A%2F%2Fi.imgur.com%2F4cPZLoo.png&w=400&output=jpg&q=80" alt="prosperoOS v0.1" width="300"></a>
       <br><br>
@@ -292,14 +298,14 @@
       <b><a href="https://github.com/PlayingKarrde/switchOS">switchOS v0.3</a></b><br>
       <sub>@PlayingKarrde</sub>
     </td>
-    <td align="center" valign="top" width="33%">
-      <a href="https://github.com/r3tro80/bartopOS"><img src="https://images.weserv.nl/?url=https%3A%2F%2Fi.imgur.com%2FC4fhhAk.png&w=400&output=jpg&q=80" alt="bartopOS v1.0" width="300"></a>
-      <br><br>
-      <b><a href="https://github.com/r3tro80/bartopOS">bartopOS v1.0</a></b><br>
-      <sub>@r3tro80</sub>
-    </td>
   </tr>
   <tr>
+    <td align="center" valign="top" width="33%">
+      <a href="https://github.com/r3tro80/bartopOS"><img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fr3tro80%2FbartopOS%2FHEAD%2Fassets%2Fimages%2Fscreenshots%2F01-home-blue.webp&w=400&output=jpg&q=80" alt="bartopOS 2.1" width="300"></a>
+      <br><br>
+      <b><a href="https://github.com/r3tro80/bartopOS">bartopOS 2.1</a></b><br>
+      <sub>@r3tro80</sub>
+    </td>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/RBertoCases/skylineOS"><img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2FRBertoCases%2FskylineOS%2FHEAD%2Fassets%2Fimages%2Fscreenshot_bar_start.jpg&w=400&output=jpg&q=80" alt="skylineOS" width="300"></a>
       <br><br>
@@ -312,14 +318,14 @@
       <b><a href="https://github.com/riquenunes/pegasus-theme-npe">New Pegasus Experience Theme</a></b><br>
       <sub>@riquenunes</sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/RobZombie9043/COLORFUL"><img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2FRobZombie9043%2FCOLORFUL%2FHEAD%2F.meta%2Fscreenshots%2FCollectionsWheel.png&w=400&output=jpg&q=80" alt="COLORFUL" width="300"></a>
       <br><br>
       <b><a href="https://github.com/RobZombie9043/COLORFUL">COLORFUL</a></b><br>
       <sub>@RobZombie9043</sub>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/rutantan/zephyr"><img src="https://images.weserv.nl/?url=https%3A%2F%2Fi.imgur.com%2F9FZeOpt.png&w=400&output=jpg&q=80" alt="ZEPHYR v1.1" width="300"></a>
       <br><br>
@@ -332,14 +338,14 @@
       <b><a href="https://github.com/SinisterSpatula/pegasus-theme-gpiOS">pegasus-theme-gpiOS</a></b><br>
       <sub>@SinisterSpatula</sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/thomas0465/PegasusBoyLite"><img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fthomas0465%2FPegasusBoyLite%2FHEAD%2Fassets%2Fscreenshots%2Fphoto.jpg&w=400&output=jpg&q=80" alt="Pegasus Boy Lite" width="300"></a>
       <br><br>
       <b><a href="https://github.com/thomas0465/PegasusBoyLite">Pegasus Boy Lite</a></b><br>
       <sub>@thomas0465</sub>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/TigraTT-Driver/shinretro"><img src="https://images.weserv.nl/?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FYbPcsC95Qc0%2F0.jpg&w=400&output=jpg&q=80" alt="shinretro" width="300"></a>
       <br><br>
@@ -352,14 +358,14 @@
       <b><a href="https://github.com/travrei/revolutionmenu">Revolution Menu</a></b><br>
       <sub>@travrei</sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/valsou/neoretro"><img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fvalsou%2Fneoretro%2FHEAD%2Fassets%2Flogo_neoretro.png&w=400&output=jpg&q=80" alt="neoretrō v0.131" width="300"></a>
       <br><br>
       <b><a href="https://github.com/valsou/neoretro">neoretrō v0.131</a></b><br>
       <sub>@valsou</sub>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/VGmove/EasyLaunch"><img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2FVGmove%2FEasyLaunch%2FHEAD%2F.meta%2Fscreenshot_1.png&w=400&output=jpg&q=80" alt="EasyLaunch" width="300"></a>
       <br><br>
@@ -372,20 +378,28 @@
       <b><a href="https://github.com/waldnercharles/Minimis">Minimis</a></b><br>
       <sub>@waldnercharles</sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/y-muller/retromega-sleipnir"><img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fy-muller%2Fretromega-sleipnir%2FHEAD%2F.meta%2Fscreenshots%2FGameListDarkTheme.png&w=400&output=jpg&q=80" alt="Sleipnir" width="300"></a>
       <br><br>
       <b><a href="https://github.com/y-muller/retromega-sleipnir">Sleipnir</a></b><br>
       <sub>@y-muller</sub>
     </td>
-  </tr>
-  <tr>
+    <td align="center" valign="top" width="33%">
+      <a href="https://github.com/ZagonAb/Aethon"><img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2FZagonAb%2FAethon%2F5ae0d67d25375346bd3d9374622ba33ddabcad96%2F.meta%2Fscreenshots%2Fscreen.png&w=400&output=jpg&q=80" alt="AETHON" width="300"></a>
+      <br><br>
+      <b><a href="https://github.com/ZagonAb/Aethon">AETHON</a></b><br>
+      <sub>@ZagonAb</sub>
+    </td>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/ZagonAb/Amberline"><img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2FZagonAb%2FAmberline%2F09382be5d2668935680f90cf6eeea8bea62e16bc%2F.meta%2Fscreenshots%2Fscreen0.png&w=400&output=jpg&q=80" alt="Amberline" width="300"></a>
       <br><br>
       <b><a href="https://github.com/ZagonAb/Amberline">Amberline</a></b><br>
       <sub>@ZagonAb</sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/ZagonAb/BigScreenFE"><img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2FZagonAb%2FBigScreenFE%2F34787e46fbf4e95c9e88b94f2eed2be668a4f4c0%2F.meta%2Fscreenshots%2F0.png&w=400&output=jpg&q=80" alt="BigScreenFE" width="300"></a>
       <br><br>
@@ -398,14 +412,14 @@
       <b><a href="https://github.com/ZagonAb/Collection-Hub">Collection Hub</a></b><br>
       <sub>@ZagonAb</sub>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/ZagonAb/ColorShader"><img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2FZagonAb%2FColorShader%2F86fd1aba834be719e9eaa4fe3d8de89a1f0f1180%2F.meta%2Fscreenshots%2Faspect-ratio-showcase.png&w=400&output=jpg&q=80" alt="ColorShader" width="300"></a>
       <br><br>
       <b><a href="https://github.com/ZagonAb/ColorShader">ColorShader</a></b><br>
       <sub>@ZagonAb</sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/ZagonAb/Flat-Ozone"><img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2FZagonAb%2FFlat-Ozone%2F50d6720f422d2d30cf9b1dbdf8cde88718462df3%2F.meta%2Fscreenshots%2Fscreen1.png&w=400&output=jpg&q=80" alt="Flat Ozone theme for Pegasus" width="300"></a>
       <br><br>
@@ -418,14 +432,14 @@
       <b><a href="https://github.com/ZagonAb/FlatFlix">FlatFlix</a></b><br>
       <sub>@ZagonAb</sub>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/ZagonAb/Ludens-Pegasus"><img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2FZagonAb%2FLudens-Pegasus%2Ff8757ec6faf894622b00cac82617b5c1f4eed4ef%2F.meta%2Fscreenshots%2Fscreen0.png&w=400&output=jpg&q=80" alt="Ludens" width="300"></a>
       <br><br>
       <b><a href="https://github.com/ZagonAb/Ludens-Pegasus">Ludens</a></b><br>
       <sub>@ZagonAb</sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/ZagonAb/Nostalgia-Grid"><img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2FZagonAb%2FNostalgia-Grid%2F97bec0cd55ecc980808c98c22d02feefdd6252a6%2F.meta%2Fscreenshots%2Fscreen0.png&w=400&output=jpg&q=80" alt="Nostalgia-Grid theme for Pegasus" width="300"></a>
       <br><br>
@@ -438,14 +452,14 @@
       <b><a href="https://github.com/ZagonAb/pegasus-beacon-lite">PEGASUS BEACON LITE</a></b><br>
       <sub>@ZagonAb</sub>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/ZagonAb/pegasus-box"><img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2FZagonAb%2Fpegasus-box%2F2499f52614e1dacf8bf574c923d77deab7c6b1d6%2F.meta%2Fscreenshots%2Fscreen0.png&w=400&output=jpg&q=80" alt="pegasus box" width="300"></a>
       <br><br>
       <b><a href="https://github.com/ZagonAb/pegasus-box">pegasus box</a></b><br>
       <sub>@ZagonAb</sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/ZagonAb/PlayHub"><img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2FZagonAb%2FPlayHub%2Fbacc2fc6d313205f1b6a95fecd3a9c0d4714923a%2F.meta%2Fscreenshots%2Fscreen0.png&w=400&output=jpg&q=80" alt="PlayHub" width="300"></a>
       <br><br>
@@ -458,14 +472,14 @@
       <b><a href="https://github.com/ZagonAb/RGLegacy">RGLegacy</a></b><br>
       <sub>@ZagonAb</sub>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/ZagonAb/Run-Game"><img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2FZagonAb%2FRun-Game%2F6ea83d8752120aaf3b891f368f335974238e1cce%2F.meta%2Fscreenshots%2Faspect-ratio-16x9-4x3.png&w=400&output=jpg&q=80" alt="Run&Game" width="300"></a>
       <br><br>
       <b><a href="https://github.com/ZagonAb/Run-Game">Run&Game</a></b><br>
       <sub>@ZagonAb</sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/ZagonAb/Vapour-Pegasus"><img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2FZagonAb%2FVapour-Pegasus%2F064d125c5a023702ae61d320a3b391d6fc55bcf5%2F.meta%2Fscreenshots%2Fscreen0.png&w=400&output=jpg&q=80" alt="Vapour Pegasus" width="300"></a>
       <br><br>
@@ -478,6 +492,7 @@
       <b><a href="https://github.com/ZagonAb/VideoGame">VideoGame</a></b><br>
       <sub>@ZagonAb</sub>
     </td>
+    <td width="33%"></td>
   </tr>
 </table>
 
@@ -582,9 +597,10 @@
 
 </details>
 
-<details><summary><b>Retro Mega Neo</b> (@hazem-abdelghani) — 2 张</summary>
+<details><summary><b>Retro Mega Neo</b> (@hazem-abdelghani) — 3 张</summary>
 
 <p>
+  <img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fhazem-abdelghani%2Fretromega-neo%2FHEAD%2F.meta%2Flogo%2FRetro-Mega-Neo-Logo.png&w=400&output=jpg&q=80" width="420" alt="Retro Mega Neo">
   <img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fhazem-abdelghani%2Fretromega-neo%2FHEAD%2F.meta%2Fscreenshots%2Fcollections.png&w=400&output=jpg&q=80" width="420" alt="Retro Mega Neo">
   <img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fhazem-abdelghani%2Fretromega-neo%2FHEAD%2F.meta%2Fscreenshots%2Fsidebar.png&w=400&output=jpg&q=80" width="420" alt="Retro Mega Neo">
 </p>
@@ -656,6 +672,15 @@
   <img src="https://images.weserv.nl/?url=https%3A%2F%2Fgithub.com%2Fuser-attachments%2Fassets%2Fbc4ff12a-f80e-4691-80bd-993867c2dafc&w=400&output=jpg&q=80" width="420" alt="XboxOSv2">
   <img src="https://images.weserv.nl/?url=https%3A%2F%2Fgithub.com%2Fuser-attachments%2Fassets%2Fcefe52e5-5e0b-493a-a52e-dea7b9926f27&w=400&output=jpg&q=80" width="420" alt="XboxOSv2">
   <img src="https://images.weserv.nl/?url=https%3A%2F%2Fgithub.com%2Fuser-attachments%2Fassets%2F95d88cf7-3b2d-4e5a-9d07-d89a1b8e92e6&w=400&output=jpg&q=80" width="420" alt="XboxOSv2">
+</p>
+
+</details>
+
+<details><summary><b>XBSX|Experience</b> (@luxureousproductions-bit) — 2 张</summary>
+
+<p>
+  <img src="https://images.weserv.nl/?url=https%3A%2F%2Fgithub.com%2Fuser-attachments%2Fassets%2Fd3533a0f-cc5c-4db8-9817-d55f2e144134&w=400&output=jpg&q=80" width="420" alt="XBSX|Experience">
+  <img src="https://images.weserv.nl/?url=https%3A%2F%2Fgithub.com%2Fuser-attachments%2Fassets%2Fff7194f9-dd86-4cbb-b460-38475856ceac&w=400&output=jpg&q=80" width="420" alt="XBSX|Experience">
 </p>
 
 </details>
@@ -738,12 +763,12 @@
 
 </details>
 
-<details><summary><b>bartopOS v1.0</b> (@r3tro80) — 3 张</summary>
+<details><summary><b>bartopOS 2.1</b> (@r3tro80) — 3 张</summary>
 
 <p>
-  <img src="https://images.weserv.nl/?url=https%3A%2F%2Fi.imgur.com%2FC4fhhAk.png&w=400&output=jpg&q=80" width="420" alt="bartopOS v1.0">
-  <img src="https://images.weserv.nl/?url=https%3A%2F%2Fi.imgur.com%2Fn9P5CtG.png&w=400&output=jpg&q=80" width="420" alt="bartopOS v1.0">
-  <img src="https://images.weserv.nl/?url=https%3A%2F%2Fi.imgur.com%2FFZJJCpS.png&w=400&output=jpg&q=80" width="420" alt="bartopOS v1.0">
+  <img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fr3tro80%2FbartopOS%2FHEAD%2Fassets%2Fimages%2Fscreenshots%2F01-home-blue.webp&w=400&output=jpg&q=80" width="420" alt="bartopOS 2.1">
+  <img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fr3tro80%2FbartopOS%2FHEAD%2Fassets%2Fimages%2Fscreenshots%2F02-grid-blue.webp&w=400&output=jpg&q=80" width="420" alt="bartopOS 2.1">
+  <img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fr3tro80%2FbartopOS%2FHEAD%2Fassets%2Fimages%2Fscreenshots%2F03-grid-porcelain.webp&w=400&output=jpg&q=80" width="420" alt="bartopOS 2.1">
 </p>
 
 </details>
@@ -833,6 +858,16 @@
   <img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fy-muller%2Fretromega-sleipnir%2FHEAD%2F.meta%2Fscreenshots%2FGameListDarkTheme.png&w=400&output=jpg&q=80" width="420" alt="Sleipnir">
   <img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fy-muller%2Fretromega-sleipnir%2FHEAD%2F.meta%2Fscreenshots%2FGameDetails.png&w=400&output=jpg&q=80" width="420" alt="Sleipnir">
   <img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fy-muller%2Fretromega-sleipnir%2FHEAD%2F.meta%2Fscreenshots%2FGameDetailsPlayStationButtons.png&w=400&output=jpg&q=80" width="420" alt="Sleipnir">
+</p>
+
+</details>
+
+<details><summary><b>AETHON</b> (@ZagonAb) — 3 张</summary>
+
+<p>
+  <img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2FZagonAb%2FAethon%2F5ae0d67d25375346bd3d9374622ba33ddabcad96%2F.meta%2Fscreenshots%2Fscreen.png&w=400&output=jpg&q=80" width="420" alt="AETHON">
+  <img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2FZagonAb%2FAethon%2F5ae0d67d25375346bd3d9374622ba33ddabcad96%2F.meta%2Fscreenshots%2Fscreen1.png&w=400&output=jpg&q=80" width="420" alt="AETHON">
+  <img src="https://images.weserv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2FZagonAb%2FAethon%2F5ae0d67d25375346bd3d9374622ba33ddabcad96%2F.meta%2Fscreenshots%2Fscreen2.png&w=400&output=jpg&q=80" width="420" alt="AETHON">
 </p>
 
 </details>

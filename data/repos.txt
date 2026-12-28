@@ -25,6 +25,7 @@ https://github.com/jimbob4000/gameOS
 https://github.com/LeeBigelow/pegasus-theme-amiga-workbench
 https://github.com/LeeBigelow/pegasus-theme-slatest
 https://github.com/luxureousproductions-bit/XboxOSv2
+https://github.com/luxureousproductions-bit/XBSX-Experience
 https://github.com/Lx-Dm/Pegasus-theme-XrossMediaBar
 https://github.com/mlumeau/pegasus-theme-clean-covers
 https://github.com/mlumeau/pegasus-theme-clean-covers-desktop
@@ -54,6 +55,7 @@ https://github.com/valsou/neoretro
 https://github.com/VGmove/EasyLaunch
 https://github.com/waldnercharles/Minimis
 https://github.com/y-muller/retromega-sleipnir
+https://github.com/ZagonAb/Aethon
 https://github.com/ZagonAb/Amberline
 https://github.com/ZagonAb/BigScreenFE
 https://github.com/ZagonAb/Collection-Hub
